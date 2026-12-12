@@ -6,8 +6,8 @@ import type { LicenseRecord, DailyVolume, StatCardData, CountyVolume } from './t
 
 export const DATA_AS_OF = '2026-06-15'
 export const DATA_SOURCE = 'Florida DBPR — Division of Alcoholic Beverages & Tobacco and Division of Hotels & Restaurants'
-export const TOTAL_LICENSEES = 52457
-export const TOTAL_NEW_RESTAURANTS_FY = 2792
+export const TOTAL_LICENSEES = 52470
+export const TOTAL_NEW_RESTAURANTS_FY = 2841
 
 export const REAL_LICENSES: LicenseRecord[] = [
   {
@@ -33,31 +33,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-10-16",
     "eventType": "new_filing",
     "eventTimestamp": "2026-10-16T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV6911468",
-    "licenseNumber": "BEV6911468",
-    "licenseType": "BEV",
-    "status": "active",
-    "businessName": "American Legion Campbell-Lossing Post 53",
-    "legalName": "American Legion Campbell Lossing Post 53",
-    "dbaName": "American Legion Campbell-Lossing Post 53",
-    "address": {
-      "street": "2544 PARK DRIVE",
-      "city": "Sanford",
-      "county": "Seminole",
-      "state": "FL",
-      "zip": "32773",
-      "lat": 28.783787964765,
-      "lng": -81.270713808051
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-10-12",
-    "expirationDate": "2027-09-30",
-    "issuedDate": "2026-10-12",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-10-12T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -236,31 +211,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
-    "id": "lic_BEV3913934",
-    "licenseNumber": "BEV3913934",
-    "licenseType": "BEV",
-    "status": "active",
-    "businessName": "Greater Hillsborough County Fair Association INC",
-    "legalName": "Greater Hillsborough County Fair Association INC",
-    "dbaName": "Greater Hillsborough County Fair Association INC",
-    "address": {
-      "street": "215 SYDNEY WASHER ROAD",
-      "city": "Dover",
-      "county": "Hillsborough",
-      "state": "FL",
-      "zip": "33527",
-      "lat": 27.940101719959,
-      "lng": -82.202973327404
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-10-27",
-    "expirationDate": "2027-09-30",
-    "issuedDate": "2026-10-27",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-10-27T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
     "id": "lic_BEV5815292",
     "licenseNumber": "BEV5815292",
     "licenseType": "COP",
@@ -378,11 +328,11 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lng": -80.223721845656
     },
     "filedDate": "2026-10-24",
-    "effectiveDate": "2026-11-20",
-    "expirationDate": null,
-    "issuedDate": "2026-11-20",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-12-10",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-11-20T00:00:00Z",
+    "eventTimestamp": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -961,6 +911,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
+    "id": "lic_BEV2339197",
+    "licenseNumber": "BEV2339197",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Lo Del Jamaliche",
+    "legalName": "Iamaliche Avm-11 Group LLC",
+    "dbaName": "Lo Del Jamaliche",
+    "address": {
+      "street": "780-784 E 57TH ST",
+      "city": "Hialeah",
+      "county": "Miami-Dade",
+      "state": "FL",
+      "zip": "33013",
+      "lat": 25.874522652355,
+      "lng": -80.267297998072
+    },
+    "filedDate": "2026-10-15",
+    "effectiveDate": "2026-12-09",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-12-09",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
     "id": "lic_BEV2612995",
     "licenseNumber": "BEV2612995",
     "licenseType": "COP",
@@ -1086,56 +1061,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
-    "id": "lic_BEV2339197",
-    "licenseNumber": "BEV2339197",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Lo Del Jamaliche",
-    "legalName": "Iamaliche Avm-11 Group LLC",
-    "dbaName": "Lo Del Jamaliche",
-    "address": {
-      "street": "780-784 E 57TH ST",
-      "city": "Hialeah",
-      "county": "Miami-Dade",
-      "state": "FL",
-      "zip": "33013",
-      "lat": 25.874522652355,
-      "lng": -80.267297998072
-    },
-    "filedDate": "2026-10-15",
-    "effectiveDate": "2026-12-08",
-    "expirationDate": null,
-    "issuedDate": "2026-12-08",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-12-08T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV2339189",
-    "licenseNumber": "BEV2339189",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Chipotle Mexican Grill",
-    "legalName": "Chipotle Mexican Grill Of Colorado, LLC",
-    "dbaName": "Chipotle Mexican Grill",
-    "address": {
-      "street": "12571 BISCAYNE BLVD",
-      "city": "North Miami",
-      "county": "Miami-Dade",
-      "state": "FL",
-      "zip": "33181",
-      "lat": 25.891884485057,
-      "lng": -80.162901183311
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-11-18",
-    "expirationDate": null,
-    "issuedDate": "2026-11-18",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-18T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
     "id": "lic_BEV6502820",
     "licenseNumber": "BEV6502820",
     "licenseType": "COP",
@@ -1258,31 +1183,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-10-30",
     "eventType": "new_filing",
     "eventTimestamp": "2026-10-30T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV5603868",
-    "licenseNumber": "BEV5603868",
-    "licenseType": "BEV",
-    "status": "active",
-    "businessName": "Tip Sea Turtle & Silver Beach Towers Beach Club",
-    "legalName": "Fins Up 2 LLC",
-    "dbaName": "Tip Sea Turtle & Silver Beach Towers Beach Club",
-    "address": {
-      "street": "1048 US HWY 98",
-      "city": "Destin",
-      "county": "Okaloosa",
-      "state": "FL",
-      "zip": "32541",
-      "lat": 30.386099688981,
-      "lng": -86.467508259617
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-11-12",
-    "expirationDate": "2027-09-30",
-    "issuedDate": "2026-11-12",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-12T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -1561,6 +1461,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
+    "id": "lic_BEV2613003",
+    "licenseNumber": "BEV2613003",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Sago Coffee",
+    "legalName": "Sago Coffee LLC",
+    "dbaName": "Sago Coffee",
+    "address": {
+      "street": "318 7TH AVE N, STE C",
+      "city": "Jacksonville Beach",
+      "county": "Duval",
+      "state": "FL",
+      "zip": "32250",
+      "lat": 30.295479807772,
+      "lng": -81.393513599841
+    },
+    "filedDate": "2026-11-12",
+    "effectiveDate": "2026-12-09",
+    "expirationDate": "2027-09-30",
+    "issuedDate": "2026-12-09",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
     "id": "lic_BEV6019424",
     "licenseNumber": "BEV6019424",
     "licenseType": "COP",
@@ -1783,31 +1708,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-10-30",
     "eventType": "new_filing",
     "eventTimestamp": "2026-10-30T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV2613003",
-    "licenseNumber": "BEV2613003",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Sago Coffee",
-    "legalName": "Sago Coffee LLC",
-    "dbaName": "Sago Coffee",
-    "address": {
-      "street": "318 7TH AVE N, STE C",
-      "city": "Jacksonville Beach",
-      "county": "Duval",
-      "state": "FL",
-      "zip": "32250",
-      "lat": 30.295479807772,
-      "lng": -81.393513599841
-    },
-    "filedDate": "2026-11-12",
-    "effectiveDate": "2026-11-17",
-    "expirationDate": null,
-    "issuedDate": "2026-11-17",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-17T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -2261,6 +2161,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
+    "id": "lic_BEV2607682",
+    "licenseNumber": "BEV2607682",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Seafood Express And More Restaurant",
+    "legalName": "Seafood Express And More Restaurant LLC",
+    "dbaName": "Seafood Express And More Restaurant",
+    "address": {
+      "street": "12961 NORTH MAIN ST, STE 105",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "state": "FL",
+      "zip": "32218",
+      "lat": 30.471867351794,
+      "lng": -81.631116793802
+    },
+    "filedDate": "2026-12-10",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": "2027-09-30",
+    "issuedDate": "2026-12-10",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-10T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
     "id": "lic_BEV2339195",
     "licenseNumber": "BEV2339195",
     "licenseType": "COP",
@@ -2386,31 +2311,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
-    "id": "lic_BEV6401253",
-    "licenseNumber": "BEV6401253",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Backwoods Country Kitchen",
-    "legalName": "Backwoods Country Kitchen INC",
-    "dbaName": "Backwoods Country Kitchen",
-    "address": {
-      "street": "888 CR 310",
-      "city": "Interlachen",
-      "county": "Putnam",
-      "state": "FL",
-      "zip": "32148",
-      "lat": 29.551405429636,
-      "lng": -81.875881574689
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-11-30",
-    "expirationDate": null,
-    "issuedDate": "2026-11-30",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-30T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
     "id": "lic_BEV7408934",
     "licenseNumber": "BEV7408934",
     "licenseType": "COP",
@@ -2508,31 +2408,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-12-07",
     "eventType": "new_filing",
     "eventTimestamp": "2026-12-07T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV6603718",
-    "licenseNumber": "BEV6603718",
-    "licenseType": "SRX",
-    "status": "active",
-    "businessName": "Coastal Hideaway",
-    "legalName": "Stellas Coastal Enterprise LLC",
-    "dbaName": "Coastal Hideaway",
-    "address": {
-      "street": "2400 S OCEAN DR",
-      "city": "Fort Pierce",
-      "county": "St. Lucie",
-      "state": "FL",
-      "zip": "34949",
-      "lat": 27.4818250048,
-      "lng": -80.295585396037
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-11-04",
-    "expirationDate": "2027-03-31",
-    "issuedDate": "2026-11-04",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-04T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -2786,31 +2661,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
-    "id": "lic_BEV6200681",
-    "licenseNumber": "BEV6200681",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Gulfport Liquors/Sazarac Lounge",
-    "legalName": "Gulfport Beverage LLC",
-    "dbaName": "Gulfport Liquors/Sazarac Lounge",
-    "address": {
-      "street": "4918 GULFPORT BLVD S",
-      "city": "Gulfport",
-      "county": "Pinellas",
-      "state": "FL",
-      "zip": "33707",
-      "lat": 27.748245241256,
-      "lng": -82.699925960136
-    },
-    "filedDate": "2026-10-16",
-    "effectiveDate": "2026-10-16",
-    "expirationDate": null,
-    "issuedDate": "2026-10-16",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-10-16T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
     "id": "lic_BEV2339191",
     "licenseNumber": "BEV2339191",
     "licenseType": "APS",
@@ -2836,31 +2686,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
-    "id": "lic_BEV1103618",
-    "licenseNumber": "BEV1103618",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Nest + Nibble Cafe",
-    "legalName": "Nest And Nibble LLC",
-    "dbaName": "Nest + Nibble Cafe",
-    "address": {
-      "street": "14 SW 1ST AVE",
-      "city": "Gainesville",
-      "county": "Alachua",
-      "state": "FL",
-      "zip": "32601",
-      "lat": 29.651119705127,
-      "lng": -82.325153469274
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-12-04",
-    "expirationDate": "2027-09-30",
-    "issuedDate": "2026-12-04",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-12-04T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
     "id": "lic_BEV3913937",
     "licenseNumber": "BEV3913937",
     "licenseType": "SRX",
@@ -2883,56 +2708,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-10-29",
     "eventType": "new_filing",
     "eventTimestamp": "2026-10-29T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV5303056",
-    "licenseNumber": "BEV5303056",
-    "licenseType": "SRX",
-    "status": "active",
-    "businessName": "Papi Chulo Taco Bar",
-    "legalName": "Papi Chulo Taco Bar Palm City INC",
-    "dbaName": "Papi Chulo Taco Bar",
-    "address": {
-      "street": "2916 SW MAPP ROAD",
-      "city": "Palm City",
-      "county": "Martin",
-      "state": "FL",
-      "zip": "34990",
-      "lat": 27.169640012781,
-      "lng": -80.269434383323
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-11-07",
-    "expirationDate": "2027-03-31",
-    "issuedDate": "2026-11-07",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-07T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV5203861",
-    "licenseNumber": "BEV5203861",
-    "licenseType": "SRX",
-    "status": "active",
-    "businessName": "18 South Restaurant And Saloon",
-    "legalName": "Swags Concepts LLC",
-    "dbaName": "18 South Restaurant And Saloon",
-    "address": {
-      "street": "20 S. MAGNOLIA AVE",
-      "city": "Ocala",
-      "county": "Marion",
-      "state": "FL",
-      "zip": "34471",
-      "lat": 29.186115866822,
-      "lng": -82.137018700318
-    },
-    "filedDate": "2026-10-12",
-    "effectiveDate": "2026-10-30",
-    "expirationDate": "2027-09-30",
-    "issuedDate": "2026-10-30",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-10-30T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -3008,6 +2783,231 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-11-12",
     "eventType": "new_filing",
     "eventTimestamp": "2026-11-12T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV1625430",
+    "licenseNumber": "BEV1625430",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Woodone Ramen",
+    "legalName": "Sunshine Formosa LLC",
+    "dbaName": "Woodone Ramen",
+    "address": {
+      "street": "910 N FEDERAL HWY",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "state": "FL",
+      "zip": "33304",
+      "lat": 26.135452335873,
+      "lng": -80.137552242317
+    },
+    "filedDate": "2026-10-13",
+    "effectiveDate": "2026-11-10",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-11-10",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-11-10T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV2612002",
+    "licenseNumber": "BEV2612002",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Falafel X Bar",
+    "legalName": "Christadi Hospitality LLC",
+    "dbaName": "Falafel X Bar",
+    "address": {
+      "street": "4162 HERSCHEL ST",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "state": "FL",
+      "zip": "32210",
+      "lat": 30.286865823588,
+      "lng": -81.713502670066
+    },
+    "filedDate": "2026-10-14",
+    "effectiveDate": "2026-12-08",
+    "expirationDate": "2027-09-30",
+    "issuedDate": "2026-12-08",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-08T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV4609053",
+    "licenseNumber": "BEV4609053",
+    "licenseType": "APS",
+    "status": "active",
+    "businessName": "El Caribe Minimarket II, LLC.",
+    "legalName": "El Caribe Minimarket II, LLC.",
+    "dbaName": "El Caribe Minimarket II, LLC.",
+    "address": {
+      "street": "1327 NE PINE ISLAND RD, SUITE 106-107",
+      "city": "Cape Coral",
+      "county": "Lee",
+      "state": "FL",
+      "zip": "33909",
+      "lat": 26.665262095591,
+      "lng": -81.946296221621
+    },
+    "filedDate": "2026-10-13",
+    "effectiveDate": "2026-10-13",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-10-13",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-10-13T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV6806048",
+    "licenseNumber": "BEV6806048",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Piesano's Pizza Cucina",
+    "legalName": "Pizzacucina LLC",
+    "dbaName": "Piesano's Pizza Cucina",
+    "address": {
+      "street": "14919 TAMIAMI TRAIL",
+      "city": "North Port",
+      "county": "Sarasota",
+      "state": "FL",
+      "zip": "34287",
+      "lat": 27.038774112172,
+      "lng": -82.22110415632
+    },
+    "filedDate": "2026-12-04",
+    "effectiveDate": "2026-12-04",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-12-04",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-04T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV1600215",
+    "licenseNumber": "BEV1600215",
+    "licenseType": "APS",
+    "status": "active",
+    "businessName": "Flo Liquor Southwest Ranches",
+    "legalName": "Roca Liquors LLC",
+    "dbaName": "Flo Liquor Southwest Ranches",
+    "address": {
+      "street": "15701 SHERIDAN ST SUITE A",
+      "city": "Southwest Ranches",
+      "county": "Broward",
+      "state": "FL",
+      "zip": "33331",
+      "lat": 26.029584607831,
+      "lng": -80.358749573297
+    },
+    "filedDate": "2026-10-14",
+    "effectiveDate": "2026-10-21",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-10-21",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-10-21T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV5400161",
+    "licenseNumber": "BEV5400161",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Don's Place Kw",
+    "legalName": "Don's Place Kw LLC",
+    "dbaName": "Don's Place Kw",
+    "address": {
+      "street": "1000 TRUMAN AVENUE",
+      "city": "Key West",
+      "county": "Monroe",
+      "state": "FL",
+      "zip": "33040",
+      "lat": 24.554775769346,
+      "lng": -81.793314728068
+    },
+    "filedDate": "2026-10-13",
+    "effectiveDate": "2026-10-22",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-10-22",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-10-22T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV6307608",
+    "licenseNumber": "BEV6307608",
+    "licenseType": "SRX",
+    "status": "active",
+    "businessName": "Taqueria Agave LLC",
+    "legalName": "Taqueria Agave LLC",
+    "dbaName": "Taqueria Agave LLC",
+    "address": {
+      "street": "1671 E HINSON AVE",
+      "city": "Haines City",
+      "county": "Polk",
+      "state": "FL",
+      "zip": "33844",
+      "lat": null,
+      "lng": null
+    },
+    "filedDate": "2026-10-16",
+    "effectiveDate": "2026-12-01",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-12-01",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-01T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV3913942",
+    "licenseNumber": "BEV3913942",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Dona Alicia Creative Cuban Cuisine",
+    "legalName": "Pijo Land Investment LLC",
+    "dbaName": "Dona Alicia Creative Cuban Cuisine",
+    "address": {
+      "street": "9664 W LINEBAUGH AVE",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "state": "FL",
+      "zip": "33626",
+      "lat": 28.043516408548,
+      "lng": -82.59259895725
+    },
+    "filedDate": "2026-10-23",
+    "effectiveDate": "2026-11-04",
+    "expirationDate": "2027-09-30",
+    "issuedDate": "2026-11-04",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-11-04T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
+    "id": "lic_BEV1625433",
+    "licenseNumber": "BEV1625433",
+    "licenseType": "APS",
+    "status": "active",
+    "businessName": "Gulf",
+    "legalName": "Cristal Energy LLC",
+    "dbaName": "Gulf",
+    "address": {
+      "street": "3290 W OAKLAND PARK BLVD",
+      "city": "Lauderdale Lakes",
+      "county": "Broward",
+      "state": "FL",
+      "zip": "33311",
+      "lat": 26.165149685897,
+      "lng": -80.190913761124
+    },
+    "filedDate": "2026-10-15",
+    "effectiveDate": "2026-10-27",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-10-27",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-10-27T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -3258,6 +3258,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-10-07",
     "eventType": "new_filing",
     "eventTimestamp": "2026-10-07T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
+  },
+  {
+    "id": "lic_SEA2338973",
+    "licenseNumber": "SEA2338973",
+    "licenseType": "SEATING",
+    "status": "active",
+    "businessName": "Hadekel",
+    "legalName": "Hadekel 1 LLC",
+    "dbaName": "Hadekel",
+    "address": {
+      "street": "2500-2510 NE 186 ST",
+      "city": "Miami",
+      "county": "Miami-Dade",
+      "state": "FL",
+      "zip": "33180",
+      "lat": 25.947345131837,
+      "lng": -80.150884100599
+    },
+    "filedDate": "2026-12-10",
+    "effectiveDate": "2026-12-10",
+    "expirationDate": null,
+    "issuedDate": "2026-12-10",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-10T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
   },
   {
@@ -5236,31 +5261,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
   },
   {
-    "id": "lic_SEA3919620",
-    "licenseNumber": "SEA3919620",
-    "licenseType": "SEATING",
-    "status": "active",
-    "businessName": "Sweet Missions Cafe & Bakery",
-    "legalName": "Sweet Missions Cafe & Bakery",
-    "dbaName": "Sweet Missions Cafe & Bakery",
-    "address": {
-      "street": "2806 JAMES L REDMAN PKWY UNIT 207",
-      "city": "Plant City",
-      "county": "Hillsborough",
-      "state": "FL",
-      "zip": "33566",
-      "lat": 27.983522300175,
-      "lng": -82.121493815429
-    },
-    "filedDate": "2026-11-04",
-    "effectiveDate": "2026-11-04",
-    "expirationDate": null,
-    "issuedDate": "2026-11-04",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-11-04T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
-  },
-  {
     "id": "lic_FDACS50015",
     "licenseNumber": "50015",
     "licenseType": "FOOD_SERVICE",
@@ -5277,12 +5277,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.177661000000057,
       "lng": -85.80569999999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5310,12 +5310,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.901490000000024,
       "lng": -82.40122999999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5343,12 +5343,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.14151000000004,
       "lng": -80.12090099999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "954-565-8555",
@@ -5376,12 +5376,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.505850000000066,
       "lng": -84.25333999999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-893-3752",
@@ -5409,12 +5409,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.366161000000034,
       "lng": -86.18169399999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-267-3962",
@@ -5442,12 +5442,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.80976000000004,
       "lng": -82.65463999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "727-521-4372",
@@ -5475,12 +5475,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 29.446358000000032,
       "lng": -82.64044199999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "352-486-2131",
@@ -5508,12 +5508,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.994050000000072,
       "lng": -82.43506999999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-679-7340",
@@ -5541,12 +5541,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.301879000000042,
       "lng": -81.76085599999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "904-786-0390",
@@ -5574,12 +5574,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.210992000000033,
       "lng": -80.12211399999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "954-782-6003",
@@ -5607,12 +5607,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.49292900000006,
       "lng": -81.96814499999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5640,12 +5640,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.01066300000008,
       "lng": -80.20463799999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-467-0862",
@@ -5673,12 +5673,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.39185800000007,
       "lng": -82.50676499999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "941-351-6969",
@@ -5706,12 +5706,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.31765500000006,
       "lng": -80.15698399999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-688-1188",
@@ -5739,12 +5739,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.94143900000006,
       "lng": -82.03175699999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5772,12 +5772,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.55155300000007,
       "lng": -81.57572099999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5805,12 +5805,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.960350000000062,
       "lng": -82.76973999999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "727-461-1817",
@@ -5838,12 +5838,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.07937000000004,
       "lng": -80.69963999999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5871,12 +5871,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.578534000000047,
       "lng": -81.41712599999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -5904,12 +5904,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.79447300000004,
       "lng": -86.55793999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-682-1561",
@@ -5937,12 +5937,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.943930000000023,
       "lng": -80.20609099999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-653-2384",
@@ -5970,12 +5970,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.72651600000006,
       "lng": -87.34959599999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-587-2846",
@@ -6003,12 +6003,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.619148000000052,
       "lng": -81.99073299999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6036,12 +6036,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.011700000000076,
       "lng": -81.72661999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6069,12 +6069,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.100333000000035,
       "lng": -82.39908699999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-688-1188",
@@ -6102,12 +6102,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.02320000000003,
       "lng": -81.92479999999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6135,12 +6135,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.17558800000006,
       "lng": -80.14669199999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "954-565-2758",
@@ -6168,12 +6168,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.191802000000052,
       "lng": -81.71875899999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6201,12 +6201,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.111953000000028,
       "lng": -85.19630899999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-639-2371",
@@ -6234,12 +6234,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.942158000000063,
       "lng": -80.30490799999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-558-5073",
@@ -6267,12 +6267,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.03129000000007,
       "lng": -82.35498999999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-985-4439",
@@ -6300,12 +6300,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.010370000000023,
       "lng": -82.53231999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6333,12 +6333,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.82493000000005,
       "lng": -82.78661999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "727-393-6877",
@@ -6366,12 +6366,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.70851300000004,
       "lng": -80.22734099999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "561-798-9048",
@@ -6399,12 +6399,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.943890000000067,
       "lng": -81.22613999999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6432,12 +6432,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.297551000000055,
       "lng": -82.45412899999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-688-1188",
@@ -6465,12 +6465,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.652265000000057,
       "lng": -81.34857699999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "407-339-1593",
@@ -6498,12 +6498,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.897992000000045,
       "lng": -81.82845699999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-670-1045",
@@ -6531,12 +6531,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.109075000000075,
       "lng": -81.61812099999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-421-7621",
@@ -6564,12 +6564,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.231284000000073,
       "lng": -81.64965099999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-424-5294",
@@ -6597,12 +6597,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.39248900000007,
       "lng": -81.52815199999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "407-716-5135",
@@ -6630,12 +6630,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.760028000000034,
       "lng": -81.28223299999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "407-321-1371",
@@ -6663,12 +6663,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.508160000000032,
       "lng": -84.24964999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6696,12 +6696,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.273540000000025,
       "lng": -80.14948999999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "954-968-7114",
@@ -6729,12 +6729,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.41584000000006,
       "lng": -80.07625999999993
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-688-1188",
@@ -6762,12 +6762,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.39248900000007,
       "lng": -81.52815199999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "407-718-5474",
@@ -6795,12 +6795,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.89758000000006,
       "lng": -80.31445099999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-557-6466",
@@ -6828,12 +6828,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.418299000000047,
       "lng": -87.27514299999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "850-455-2767",
@@ -6861,12 +6861,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.733843000000036,
       "lng": -80.30239799999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-984-6520",
@@ -6894,12 +6894,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.01868600000006,
       "lng": -80.14362399999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -6927,12 +6927,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.657760000000053,
       "lng": -80.32673999999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-253-6115",
@@ -6960,12 +6960,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 26.418170000000032,
       "lng": -81.40860299999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "239-657-6188",
@@ -6993,12 +6993,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 29.99721900000003,
       "lng": -82.86280199999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "386-935-2334",
@@ -7026,12 +7026,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 30.451193000000046,
       "lng": -81.70674799999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "904-764-2855",
@@ -7059,12 +7059,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.763648000000046,
       "lng": -80.14244299999996
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-535-6599",
@@ -7092,12 +7092,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.809656000000075,
       "lng": -80.21138699999995
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-905-6050",
@@ -7125,12 +7125,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 27.575386000000037,
       "lng": -81.81808599999994
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "863-773-0965",
@@ -7158,12 +7158,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 29.054276000000073,
       "lng": -82.01231999999999
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "352-347-6642",
@@ -7191,12 +7191,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 28.566438000000062,
       "lng": -81.29397699999998
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "813-910-6878",
@@ -7224,12 +7224,12 @@ export const REAL_LICENSES: LicenseRecord[] = [
       "lat": 25.897452000000044,
       "lng": -80.24706099999997
     },
-    "filedDate": "2026-12-09",
+    "filedDate": "2026-12-12",
     "effectiveDate": null,
     "expirationDate": null,
-    "issuedDate": "2026-12-09",
+    "issuedDate": "2026-12-12",
     "eventType": "new_filing",
-    "eventTimestamp": "2026-12-09T00:00:00Z",
+    "eventTimestamp": "2026-12-12T00:00:00Z",
     "sourceUrl": "https://gis.fdacs.gov/mapping/rest/services/DFS/DFS_FOOD_SAFETY_FACILITIES_PUBLIC_VIEW/MapServer/0",
     "enrichment": {
       "phone": "305-681-0625",
@@ -7245,25 +7245,25 @@ export const REAL_LICENSES: LicenseRecord[] = [
 export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   {
     "county": "Miami-Dade",
-    "count": 6797,
+    "count": 6800,
     "lat": 25.61,
     "lng": -80.5
   },
   {
     "county": "Broward",
-    "count": 4483,
+    "count": 4485,
     "lat": 26.19,
     "lng": -80.45
   },
   {
     "county": "Palm Beach",
-    "count": 3424,
+    "count": 3422,
     "lat": 26.65,
     "lng": -80.44
   },
   {
     "county": "Orange",
-    "count": 3387,
+    "count": 3390,
     "lat": 28.51,
     "lng": -81.32
   },
@@ -7275,13 +7275,13 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Pinellas",
-    "count": 2705,
+    "count": 2703,
     "lat": 27.88,
     "lng": -82.74
   },
   {
     "county": "Duval",
-    "count": 2381,
+    "count": 2382,
     "lat": 30.33,
     "lng": -81.65
   },
@@ -7293,7 +7293,7 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Brevard",
-    "count": 1545,
+    "count": 1547,
     "lat": 28.3,
     "lng": -80.7
   },
@@ -7323,7 +7323,7 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Manatee",
-    "count": 989,
+    "count": 988,
     "lat": 27.48,
     "lng": -82.35
   },
@@ -7901,7 +7901,7 @@ export const REAL_STAT_CARDS: StatCardData[] = [
   },
   {
     "label": "Total Licensees Tracked",
-    "value": 52457,
+    "value": 52470,
     "change": 2.1,
     "sparklineData": [
       0,
@@ -7929,7 +7929,7 @@ export const REAL_STAT_CARDS: StatCardData[] = [
   },
   {
     "label": "New Restaurants (FY)",
-    "value": 2792,
+    "value": 2841,
     "change": 5.6,
     "sparklineData": [
       0,
