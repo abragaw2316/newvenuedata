@@ -6,8 +6,8 @@ import type { LicenseRecord, DailyVolume, StatCardData, CountyVolume } from './t
 
 export const DATA_AS_OF = '2026-06-15'
 export const DATA_SOURCE = 'Florida DBPR — Division of Alcoholic Beverages & Tobacco and Division of Hotels & Restaurants'
-export const TOTAL_LICENSEES = 52485
-export const TOTAL_NEW_RESTAURANTS_FY = 2880
+export const TOTAL_LICENSEES = 52502
+export const TOTAL_NEW_RESTAURANTS_FY = 2918
 
 export const REAL_LICENSES: LicenseRecord[] = [
   {
@@ -2011,6 +2011,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
+    "id": "lic_BEV2337474",
+    "licenseNumber": "BEV2337474",
+    "licenseType": "COP",
+    "status": "active",
+    "businessName": "Ropa Vieja Restaurant Bar",
+    "legalName": "Ropa Vieja Rest LLC",
+    "dbaName": "Ropa Vieja Restaurant Bar",
+    "address": {
+      "street": "1915 PONCE DE LEON BLVD",
+      "city": "Coral Gables",
+      "county": "Miami-Dade",
+      "state": "FL",
+      "zip": "33134",
+      "lat": 25.755057829898,
+      "lng": -80.258756014159
+    },
+    "filedDate": "2026-11-03",
+    "effectiveDate": "2026-12-15",
+    "expirationDate": "2027-03-31",
+    "issuedDate": "2026-12-15",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-15T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
+  },
+  {
     "id": "lic_BEV6019430",
     "licenseNumber": "BEV6019430",
     "licenseType": "COP",
@@ -2108,31 +2133,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-11-05",
     "eventType": "new_filing",
     "eventTimestamp": "2026-11-05T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
-  },
-  {
-    "id": "lic_BEV2337474",
-    "licenseNumber": "BEV2337474",
-    "licenseType": "COP",
-    "status": "active",
-    "businessName": "Ropa Vieja Restaurant Bar",
-    "legalName": "Ropa Vieja Rest LLC",
-    "dbaName": "Ropa Vieja Restaurant Bar",
-    "address": {
-      "street": "1915 PONCE DE LEON BLVD",
-      "city": "Coral Gables",
-      "county": "Miami-Dade",
-      "state": "FL",
-      "zip": "33134",
-      "lat": 25.755057829898,
-      "lng": -80.258756014159
-    },
-    "filedDate": "2026-11-03",
-    "effectiveDate": "2026-12-02",
-    "expirationDate": null,
-    "issuedDate": "2026-12-02",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-12-02T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/bd4006lic.csv"
   },
   {
@@ -5061,6 +5061,31 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
   },
   {
+    "id": "lic_SEA1626634",
+    "licenseNumber": "SEA1626634",
+    "licenseType": "SEATING",
+    "status": "active",
+    "businessName": "Ny Pizza Place",
+    "legalName": "Nypp Deerfield Beach LLC",
+    "dbaName": "Ny Pizza Place",
+    "address": {
+      "street": "1660 SE 3 CT",
+      "city": "Deerfield Beach",
+      "county": "Broward",
+      "state": "FL",
+      "zip": "33441",
+      "lat": 26.313578379492,
+      "lng": -80.08309523407
+    },
+    "filedDate": "2026-12-15",
+    "effectiveDate": "2026-12-15",
+    "expirationDate": null,
+    "issuedDate": "2026-12-15",
+    "eventType": "new_filing",
+    "eventTimestamp": "2026-12-15T00:00:00Z",
+    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
+  },
+  {
     "id": "lic_SEA1626540",
     "licenseNumber": "SEA1626540",
     "licenseType": "SEATING",
@@ -5233,31 +5258,6 @@ export const REAL_LICENSES: LicenseRecord[] = [
     "issuedDate": "2026-11-02",
     "eventType": "new_filing",
     "eventTimestamp": "2026-11-02T00:00:00Z",
-    "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
-  },
-  {
-    "id": "lic_SEA2616668",
-    "licenseNumber": "SEA2616668",
-    "licenseType": "SEATING",
-    "status": "active",
-    "businessName": "Tavola Trattoria Fla",
-    "legalName": "Tavola San Marco LLC",
-    "dbaName": "Tavola Trattoria Fla",
-    "address": {
-      "street": "1035 HENDRICKS AVE SUITE 1",
-      "city": "Jacksonville",
-      "county": "Duval",
-      "state": "FL",
-      "zip": "32207",
-      "lat": 30.315473857886,
-      "lng": -81.65466023273
-    },
-    "filedDate": "2026-07-27",
-    "effectiveDate": "2026-07-27",
-    "expirationDate": null,
-    "issuedDate": "2026-07-27",
-    "eventType": "new_filing",
-    "eventTimestamp": "2026-07-27T00:00:00Z",
     "sourceUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/newfood.csv"
   },
   {
@@ -7245,25 +7245,25 @@ export const REAL_LICENSES: LicenseRecord[] = [
 export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   {
     "county": "Miami-Dade",
-    "count": 6804,
+    "count": 6805,
     "lat": 25.61,
     "lng": -80.5
   },
   {
     "county": "Broward",
-    "count": 4483,
+    "count": 4486,
     "lat": 26.19,
     "lng": -80.45
   },
   {
     "county": "Palm Beach",
-    "count": 3424,
+    "count": 3425,
     "lat": 26.65,
     "lng": -80.44
   },
   {
     "county": "Orange",
-    "count": 3390,
+    "count": 3391,
     "lat": 28.51,
     "lng": -81.32
   },
@@ -7287,7 +7287,7 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Lee",
-    "count": 2023,
+    "count": 2024,
     "lat": 26.57,
     "lng": -81.87
   },
@@ -7305,7 +7305,7 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Polk",
-    "count": 1387,
+    "count": 1388,
     "lat": 27.95,
     "lng": -81.7
   },
@@ -7317,13 +7317,13 @@ export const REAL_COUNTY_VOLUME: CountyVolume[] = [
   },
   {
     "county": "Collier",
-    "count": 1260,
+    "count": 1262,
     "lat": 26.11,
     "lng": -81.4
   },
   {
     "county": "Manatee",
-    "count": 988,
+    "count": 989,
     "lat": 27.48,
     "lng": -82.35
   },
@@ -7901,7 +7901,7 @@ export const REAL_STAT_CARDS: StatCardData[] = [
   },
   {
     "label": "Total Licensees Tracked",
-    "value": 52485,
+    "value": 52502,
     "change": 2.1,
     "sparklineData": [
       0,
@@ -7929,7 +7929,7 @@ export const REAL_STAT_CARDS: StatCardData[] = [
   },
   {
     "label": "New Restaurants (FY)",
-    "value": 2880,
+    "value": 2918,
     "change": 5.6,
     "sparklineData": [
       0,
